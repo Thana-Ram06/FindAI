@@ -16,6 +16,22 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### AI Tools Directory (`artifacts/ai-tools-directory`)
+- **Type**: react-vite, fully static
+- **Preview path**: `/` (root)
+- **Description**: A modern, minimal AI tools directory website
+- **Features**:
+  - Dark mode toggle (default dark), using `Instrument Serif` for headings and `Inter` for body
+  - Navbar with logo and dark/light toggle
+  - Hero section with large serif heading and search bar (UI only)
+  - Categories section in a responsive grid (8 categories, hardcoded)
+  - Trending tools vertical list with rank, name, description, tag, pricing, and rating
+  - Footer with minimal branding
+  - All data hardcoded in `src/data/tools.ts`
+  - Reusable components: `ToolCard`, `CategoryCard`, `Navbar`, `Hero`, `Footer`
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages
