@@ -1,0 +1,9 @@
+{
+  "buildCommand": "pnpm --filter @workspace/ai-tools-directory run build",
+  "outputDirectory": "artifacts/ai-tools-directory/dist/public",
+  "installCommand": "pnpm install",
+  "framework": null,
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
