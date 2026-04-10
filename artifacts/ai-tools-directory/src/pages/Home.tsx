@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Link } from "wouter";
 import { Hero } from "@/components/Hero";
 import { CategoryCard } from "@/components/CategoryCard";
 import { ToolCard } from "@/components/ToolCard";
@@ -39,9 +40,11 @@ export function Home() {
               icon={<LayoutGrid size={14} className="text-muted-foreground" />}
               label="Browse by Category"
             />
-            <button className="flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground transition-colors duration-200 cursor-pointer">
-              All categories <ArrowRight size={12} />
-            </button>
+            <Link href="/category/productivity">
+              <span className="flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground transition-colors duration-200 cursor-pointer">
+                View all <ArrowRight size={12} />
+              </span>
+            </Link>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
             {categories.map((category) => (
@@ -66,8 +69,8 @@ export function Home() {
             </button>
           </div>
           <div className="flex flex-col gap-2">
-            {trendingTools.map((tool) => (
-              <ToolCard key={tool.id} tool={tool} rank={tool.id} />
+            {trendingTools.map((tool, i) => (
+              <ToolCard key={tool.id} tool={tool} rank={i + 1} />
             ))}
           </div>
         </div>
@@ -79,7 +82,6 @@ export function Home() {
       <section className="py-20 px-6">
         <div className="max-w-5xl mx-auto">
           <div className="relative rounded-2xl border border-white/[0.08] bg-card p-10 md:p-14 text-center overflow-hidden">
-            {/* Subtle glow */}
             <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
               <div className="w-80 h-40 rounded-full blur-[80px] bg-white/[0.04]" />
             </div>

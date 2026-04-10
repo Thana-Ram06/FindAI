@@ -30,11 +30,16 @@ export function Footer() {
           <p className="text-xs text-muted-foreground/50">
             © 2026 FindAI. Curated tools.
           </p>
-          <p className="text-xs text-muted-foreground/30">
-            Built with care ·{" "}
-            <span className="hover:text-muted-foreground/50 transition-colors cursor-pointer">
-              Privacy
-            </span>
+          <p className="text-xs text-muted-foreground/40">
+            Made by{" "}
+            <a
+              href="https://x.com/tr_dev06?s=21"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground/60 hover:text-foreground underline underline-offset-2 transition-colors duration-200"
+            >
+              me
+            </a>
           </p>
         </div>
       </div>

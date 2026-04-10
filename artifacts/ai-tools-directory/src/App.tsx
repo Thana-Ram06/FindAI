@@ -1,6 +1,8 @@
 import { useState, useEffect } from "react";
+import { Switch, Route } from "wouter";
 import { Navbar } from "@/components/Navbar";
 import { Home } from "@/pages/Home";
+import { CategoryPage } from "@/pages/CategoryPage";
 import { Footer } from "@/components/Footer";
 
 function App() {
@@ -18,7 +20,14 @@ function App() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Navbar isDark={isDark} onToggleDark={() => setIsDark((d) => !d)} />
-      <Home />
+      <Switch>
+        <Route path="/category/:slug">
+          {(params) => <CategoryPage slug={params.slug} />}
+        </Route>
+        <Route>
+          <Home />
+        </Route>
+      </Switch>
       <Footer />
     </div>
   );
