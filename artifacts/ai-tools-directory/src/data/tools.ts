@@ -8,6 +8,7 @@ export interface Tool {
   pricing: PricingLabel;
   rating: number;
   url: string;
+  emoji: string;
 }
 
 export interface Category {
@@ -27,6 +28,7 @@ export const trendingTools: Tool[] = [
     pricing: "Freemium",
     rating: 4.9,
     url: "https://claude.ai",
+    emoji: "🤖",
   },
   {
     id: 2,
@@ -36,6 +38,7 @@ export const trendingTools: Tool[] = [
     pricing: "Freemium",
     rating: 4.8,
     url: "https://perplexity.ai",
+    emoji: "🔍",
   },
   {
     id: 3,
@@ -45,6 +48,7 @@ export const trendingTools: Tool[] = [
     pricing: "Paid",
     rating: 4.8,
     url: "https://midjourney.com",
+    emoji: "🎨",
   },
   {
     id: 4,
@@ -54,6 +58,7 @@ export const trendingTools: Tool[] = [
     pricing: "Freemium",
     rating: 4.6,
     url: "https://notion.so",
+    emoji: "📝",
   },
   {
     id: 5,
@@ -63,6 +68,7 @@ export const trendingTools: Tool[] = [
     pricing: "Freemium",
     rating: 4.7,
     url: "https://v0.dev",
+    emoji: "⚡",
   },
   {
     id: 6,
@@ -72,6 +78,7 @@ export const trendingTools: Tool[] = [
     pricing: "Freemium",
     rating: 4.5,
     url: "https://descript.com",
+    emoji: "🎬",
   },
 ];
 

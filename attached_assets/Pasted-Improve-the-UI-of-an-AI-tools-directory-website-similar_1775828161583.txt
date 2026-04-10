@@ -1,0 +1,94 @@
+Improve the UI of an AI tools directory website (similar to rytcode.xyz) and make it feel premium, modern, and high-end like top SaaS products.
+
+Tech:
+
+* Next.js App Router
+* Tailwind CSS
+* Fully static (no API, no database)
+* Optimized for Vercel deployment
+
+Design Direction:
+
+* Ultra clean, minimal, premium SaaS UI
+* Inspired by tpot.cc, lnk.ad, and modern AI directories
+* Focus on typography, spacing, and smooth interactions
+
+Global UI Improvements:
+
+* Increase whitespace and padding across all sections
+* Use max-w-6xl or max-w-5xl centered layout
+* Add subtle borders (border-white/10 in dark mode)
+* Remove harsh shadows, use soft glow or none
+* Add smooth transitions (transition-all duration-300 ease-in-out)
+
+Typography:
+
+* Headings: "Instrument Serif" (large, elegant)
+* Body: "Inter"
+* Increase hero heading size significantly (text-5xl md:text-6xl)
+* Improve line-height and readability
+
+Navbar:
+
+* Make it sticky with backdrop blur (backdrop-blur-md)
+* Add subtle bottom border
+* Improve spacing and alignment
+
+Hero Section:
+
+* Add gradient text effect to main heading
+* Add subtle background glow or radial gradient
+* Improve search bar:
+
+  * Rounded-full
+  * Better padding
+  * Focus ring effect
+  * Slight border glow on focus
+
+Categories Section:
+
+* Convert cards into interactive hover cards:
+
+  * Hover: scale slightly (scale-105)
+  * Border highlight on hover
+  * Smooth transition
+* Add icons or emojis for categories
+* Improve grid spacing
+
+Trending Tools Section:
+
+* Make cards more premium:
+
+  * Rounded-xl
+  * Border + hover highlight
+  * Slight background change on hover
+* Add ranking badge with better styling
+* Improve typography hierarchy
+* Add tags with pill design (rounded-full px-3 py-1 text-xs)
+
+Additions:
+
+* Add "Featured Tool" section at top (highlight 1 tool bigger card)
+* Add subtle divider lines between sections
+* Add hover animations for all clickable elements
+
+Dark Mode:
+
+* Default dark theme
+* Use soft gray backgrounds (bg-[#0f0f0f] or similar)
+* Ensure contrast is comfortable (no pure white text everywhere)
+
+Micro Interactions:
+
+* Hover effects on buttons and cards
+* Smooth fade-in on load (opacity + translateY)
+* Cursor pointer on interactive elements
+
+Footer:
+
+* Minimal but aligned with rest of UI
+* Add subtle border top
+* Improve spacing
+
+Goal:
+Make the UI significantly better than rytcode.xyz, giving it a premium SaaS feel while keeping it simple and fast.
