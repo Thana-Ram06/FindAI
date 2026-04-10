@@ -1,6 +1,6 @@
 {
-  "buildCommand": "pnpm --filter @workspace/ai-tools-directory run build",
-  "outputDirectory": "artifacts/ai-tools-directory/dist/public",
+  "buildCommand": "pnpm --filter @workspace/ai-tools-directory run build && cp -r artifacts/ai-tools-directory/dist/public out",
+  "outputDirectory": "out",
   "installCommand": "pnpm install",
   "framework": null,
   "rewrites": [
