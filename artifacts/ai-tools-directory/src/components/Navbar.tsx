@@ -11,10 +11,10 @@ export function Navbar({ isDark, onToggleDark }: NavbarProps) {
       <div className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
         <a href="/" className="flex items-center gap-2 group">
           <div className="w-7 h-7 rounded-lg bg-foreground/90 flex items-center justify-center">
-            <span className="text-background text-xs font-bold leading-none">TV</span>
+            <span className="text-background text-xs font-bold leading-none">FA</span>
           </div>
           <span className="text-[15px] font-semibold tracking-tight text-foreground">
-            ToolVault
+            FindAI
           </span>
         </a>
 
