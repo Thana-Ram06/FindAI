@@ -7,9 +7,9 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-2 mb-2">
               <div className="w-6 h-6 rounded-md bg-foreground/90 flex items-center justify-center">
-                <span className="text-background text-[10px] font-bold leading-none">FA</span>
+                <span className="text-background text-[10px] font-bold leading-none">AR</span>
               </div>
-              <span className="text-sm font-semibold text-foreground">FindAI</span>
+              <span className="text-sm font-semibold text-foreground">AI Ranker</span>
             </div>
             <p className="text-xs text-muted-foreground/70 max-w-xs leading-relaxed">
               A curated directory of the best AI tools, updated weekly.
@@ -28,7 +28,7 @@ export function Footer() {
 
         <div className="mt-8 pt-6 border-t border-white/[0.05] flex flex-col sm:flex-row items-center justify-between gap-2">
           <p className="text-xs text-muted-foreground/50">
-            © 2026 FindAI. Curated tools.
+            © 2026 AI Ranker. Curated tools.
           </p>
           <p className="text-xs text-muted-foreground/40">
             Made by{" "}
